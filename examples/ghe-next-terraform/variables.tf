@@ -92,3 +92,75 @@ variable "change_management_existing_url" {
   description = "Existing change management repo URL."
   default     = ""
 }
+
+variable "cos_endpoint" {
+  type        = string
+  description = "COS endpoint"
+  default     = ""
+}
+
+variable "cos_bucket_name" {
+  type        = string
+  description = "COS bucket name"
+  default     = ""
+}
+
+variable "cos_instance_crn" {
+  type        = string
+  description = "COS instance crn"
+  default     = ""
+}
+
+variable "cos_api_key_secret_crn" {
+  type        = string
+  description = "COS api key secret_crn"
+  default     = ""
+}
+
+variable "ibmcloud_api_key_secret_crn" {
+  type        = string
+  description = "ibmcloud api key secret_crn"
+  default     = ""
+}
+
+variable "worker_id" {
+  type        = string
+  default     = "public"
+  description = "The identifier for the pipeline worker. Applies to the CI, CD and CC pipelines."
+}
+
+variable "registry_region" {
+  type        = string
+  default     = "eu-de"
+  description = "registry region for storing built images"
+}
+
+variable "registry_namespace" {
+  type        = string
+  default     = "test-namespace"
+  description = "registry region for storing built images"
+}
+
+variable "signing_key_secret_crn" {
+  type        = string
+  description = "signing key secret_crn"
+  default     = ""
+}
+
+variable "deploy_ibmcloud_api_key_secret_crn" {
+  type        = string
+  description = "ibmcloud api key secret_crn to perform deployment"
+  default     = ""
+}
+
+variable "cluster_name" {
+  type        = string
+  description = "cluster target for deployment"
+  default     = ""
+}
+
+variable "cluster_namespace" {
+  type        = string
+  description = "cluster namespace target for deployment"
+  default     = ""
+}
