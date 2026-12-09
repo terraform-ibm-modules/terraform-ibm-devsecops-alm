@@ -54,7 +54,6 @@ variable "ghe_next_github_app_credential_private_key_secret_crn" {
   type        = string
   default     = ""
   description = "CRN of the GitHub App private key secret in the secret provider"
-  sensitive   = true
 }
 
 variable "app_repo_existing_url" {
@@ -66,7 +65,6 @@ variable "app_repo_existing_url" {
 variable "repo_git_token_secret_crn" {
   type        = string
   description = "Git token used to clone repo(s)."
-  sensitive   = true
 }
 
 variable "app_repo_branch" {
@@ -138,7 +136,7 @@ variable "registry_region" {
 variable "registry_namespace" {
   type        = string
   default     = "test-namespace"
-  description = "registry region for storing built images"
+  description = "registry namespace for storing built images"
 }
 
 variable "signing_key_secret_crn" {
